@@ -92,7 +92,7 @@ export const projectsData: Project[] = [
       "Node test runner",
       "Playwright"
     ],
-    "category": "Web",
+    "category": "Automation",
     "liveUrl": "https://demos.dyangotech.com/cotizador-frio-andino/",
     "featured": false
   },
