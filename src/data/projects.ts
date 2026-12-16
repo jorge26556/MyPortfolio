@@ -34,6 +34,38 @@ const barberiAppSlides = createSlideUrls(
 );
 
 export const projectsData: Project[] = [
+  // BEGIN DyangoTech demos
+  {
+    "id": "dyango-demo-barberia-deluxe-men",
+    "title": {
+      "es": "Deluxe Men",
+      "en": "Deluxe Men"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Elige un corte por foto, consulta el precio y simula una reserva con tu barbero en Bogotá.",
+      "en": "Concept demo. Choose a haircut from a photo, check prices and simulate a booking with your barber in Bogotá."
+    },
+    "longDescription": {
+      "es": "Cada foto sugiere un servicio y un barbero. La agenda verifica la duración completa de la cita, conserva las elecciones compatibles al volver y libera el horario al cancelar. Si el navegador bloquea el almacenamiento, la reserva se mantiene en memoria durante la sesión de la página.",
+      "en": "Each photo suggests a service and barber. The schedule checks the full appointment duration, preserves compatible choices when going back and frees the slot on cancellation. If browser storage is blocked, bookings remain in memory until the page reloads."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-barberia-deluxe-men.png",
+    "mediaCaption": {
+      "es": "Portada de Deluxe Men con acceso a la galería de cortes y a la agenda",
+      "en": "Deluxe Men homepage with links to haircut styles and booking"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Playwright"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/barberia-deluxe-men/",
+    "featured": false
+  },
+  // END DyangoTech demos
   {
     id: "proj-1",
     title: {

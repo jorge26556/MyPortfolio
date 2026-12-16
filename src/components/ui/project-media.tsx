@@ -273,7 +273,9 @@ export function MediaShowcase({
   variant?: MediaVariant;
   className?: string;
 }) {
-  const title = project.title[lang];
+  const title = project.mediaType === "image" && project.id.startsWith("dyango-demo-")
+    ? project.mediaCaption?.[lang] ?? project.title[lang]
+    : project.title[lang];
 
   if (project.mediaType === "slideshow" && project.slideshowUrls) {
     return (
