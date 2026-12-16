@@ -65,6 +65,37 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/barberia-deluxe-men/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-cotizador-frio-andino",
+    "title": {
+      "es": "Frío Andino",
+      "en": "Frío Andino"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Cotizador guiado en tres pasos con precio en vivo y una bandeja que convierte los mensajes de clientes en cotizaciones.",
+      "en": "Concept demo. A three-step guided quote tool with live pricing and an inbox that turns customer messages into quotes."
+    },
+    "longDescription": {
+      "es": "El cliente elige servicio, equipos y zona, y ve el total con descuento por volumen, urgencia, traslado e IVA, con cotización imprimible. En la vista del negocio, un motor de reglas lee mensajes de WhatsApp o correo, detecta servicio, cantidad, tipo de equipo, zona y urgencia, y prepara la cotización. Si falta un dato o el pedido está fuera del catálogo, sugiere una respuesta en vez de inventar un precio.",
+      "en": "Customers pick service, units and area and see the total with volume discount, urgency, travel and VAT, plus a printable quote. In the business view, a rule engine reads WhatsApp or email messages, extracts service, quantity, unit type, area and urgency, and prepares the quote. When data is missing or the request is out of catalog, it suggests a reply instead of inventing a price."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-cotizador-frio-andino.png",
+    "mediaCaption": {
+      "es": "Cotizador de Frío Andino con los tres pasos y el resumen del precio",
+      "en": "Frío Andino quote tool with the three steps and the price summary"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node test runner",
+      "Playwright"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/cotizador-frio-andino/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
