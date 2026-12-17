@@ -127,6 +127,36 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/colegio-nueva-generacion/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-mesa-de-origen",
+    "title": {
+      "es": "Mesa de Origen",
+      "en": "Mesa de Origen"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Explora una carta colombiana, elige acompañamientos y compara el total al recoger o pedir a domicilio en Bogotá.",
+      "en": "Concept demo. Browse a Colombian menu, choose your sides and compare pickup and delivery totals in Bogotá."
+    },
+    "longDescription": {
+      "es": "La carta permite buscar por ingrediente, guardar favoritos y elegir acompañamientos. El carrito distingue dos versiones del mismo plato y recalcula el domicilio según la zona. Si el navegador bloquea el almacenamiento, el pedido sigue disponible hasta recargar. La confirmación es simulada.",
+      "en": "Diners can search by ingredient, save favorites and choose sides. The cart keeps variations of a dish separate and recalculates delivery by neighborhood. If storage is blocked, the order remains available until reload. Checkout is simulated."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-mesa-de-origen.png",
+    "mediaCaption": {
+      "es": "Carta de Mesa de Origen con lomo al fuego y filtros por categoría",
+      "en": "Mesa de Origen menu featuring grilled tenderloin and category filters"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Playwright"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/mesa-de-origen/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
