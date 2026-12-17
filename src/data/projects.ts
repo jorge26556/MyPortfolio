@@ -96,6 +96,37 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/cotizador-frio-andino/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-colegio-nueva-generacion",
+    "title": {
+      "es": "Colegio Nueva Generación",
+      "en": "Colegio Nueva Generación"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Las familias revisan la edad, los documentos, los costos y los cupos de cada grado, y agendan una visita al colegio.",
+      "en": "Concept demo. Families check the age, documents, fees and openings for each grade, then book a school visit."
+    },
+    "longDescription": {
+      "es": "El selector de grado comprueba la edad al 31 de marzo y sugiere el grado que corresponde. Cada grado muestra costos del primer año, pasos del proceso y una lista de documentos que se puede marcar. La agenda ofrece recorrido, jornada abierta o reunión con admisiones en hora de Bogotá, descuenta cupos por asistente, evita reservas duplicadas y entrega un plan con qué llevar y un evento de calendario.",
+      "en": "The grade picker checks age as of March 31 and suggests the right grade. Each grade shows first-year fees, admission steps and a document checklist. The scheduler offers a guided tour, an open day or an admissions meeting in Bogotá time, subtracts seats per attendee, blocks duplicate bookings and returns a visit plan with what to bring and a calendar event."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-colegio-nueva-generacion.png",
+    "mediaCaption": {
+      "es": "Página de admisiones del Colegio Nueva Generación con acceso a requisitos por grado y a la agenda de visitas",
+      "en": "Colegio Nueva Generación admissions page with links to grade requirements and the visit scheduler"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node test runner",
+      "Playwright"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/colegio-nueva-generacion/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
