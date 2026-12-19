@@ -157,6 +157,36 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/mesa-de-origen/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-brujula-andina",
+    "title": {
+      "es": "Brújula Andina",
+      "en": "Brújula Andina"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Compara hasta tres viajes por Colombia, elige la fecha de salida y arma la cotización con precio en vivo y anticipo.",
+      "en": "Concept demo. Compare up to three trips across Colombia, pick a departure date and build a quote with a live price and deposit."
+    },
+    "longDescription": {
+      "es": "Seis rutas con itinerario día a día, dificultad y cupos por salida. El comparador pone lado a lado precio, duración y altura, y el cotizador recalcula el total según temporada, viajeros, acomodación y extras, con anticipo del 30 %. Las cotizaciones quedan guardadas en el navegador con vencimiento, se pueden copiar como mensaje o imprimir en PDF. Ilustraciones propias y sin servicios externos.",
+      "en": "Six routes with day-by-day itineraries, difficulty and seats per departure. The comparison puts price, length and altitude side by side, and the quote recalculates the total by season, travelers, room type and extras, with a 30% deposit. Quotes are saved in the browser with an expiry date and can be copied as a message or printed to PDF. Original illustrations, no external services."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-brujula-andina.png",
+    "mediaCaption": {
+      "es": "Portada de Brújula Andina con el titular para comparar rutas y la lista de próximas salidas desde Bogotá",
+      "en": "Brújula Andina home page with the compare-routes headline and upcoming departures from Bogotá"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Playwright"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/brujula-andina/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
