@@ -187,6 +187,37 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/brujula-andina/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-inmobiliaria-umbral",
+    "title": {
+      "es": "Inmobiliaria Umbral",
+      "en": "Inmobiliaria Umbral"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Compara hasta tres viviendas en Bogotá, revisa cuánto pagarías con administración y agenda una visita simulada.",
+      "en": "Concept demo. Compare up to three homes in Bogotá, check rent including building fees and schedule a simulated viewing."
+    },
+    "longDescription": {
+      "es": "El catálogo conserva los filtros al pasar de la lista al mapa ilustrativo. Para arriendos suma la administración y para compras calcula una cuota con tasa editable. La agenda usa la hora de Bogotá, evita cruces y permite cancelar. Playwright verifica que cada columna quede visible al navegar con teclado.",
+      "en": "Filters carry over between the list and the illustrative map. Rent totals include building fees, while buyers can estimate monthly payments at an adjustable interest rate. The scheduler uses Bogotá time, prevents overlaps and supports cancellations. Playwright checks that keyboard navigation keeps each comparison column in view."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-inmobiliaria-umbral.png",
+    "mediaCaption": {
+      "es": "Buscador de Umbral y viviendas en Rosales, Cedritos y Chicó",
+      "en": "Umbral search and homes in Rosales, Cedritos and Chicó"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Playwright",
+      "axe-core"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/inmobiliaria-umbral/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
