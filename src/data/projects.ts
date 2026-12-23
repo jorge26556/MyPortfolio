@@ -218,6 +218,38 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/inmobiliaria-umbral/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-taller-motor-norte",
+    "title": {
+      "es": "Taller Motor Norte",
+      "en": "Taller Motor Norte"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Pon el kilometraje de tu carro, mira qué mantenimiento le toca y cuánto cuesta, y agenda una entrada simulada al taller.",
+      "en": "Concept demo. Enter your car's mileage, see which maintenance is due and what it costs, then schedule a simulated drop-off."
+    },
+    "longDescription": {
+      "es": "El kilometraje, la carrocería y el motor deciden qué trabajos tocan y cuánto suman. Una radiografía del carro, modelado en 3D para la demo, enlaza cada pieza con su trabajo. La agenda reparte los carros en tres elevadores sin cruces, salta domingos y festivos, y avisa del pico y placa de Bogotá. El taller cambia el estado y el cliente lo ve en su solicitud. Los datos se quedan en el navegador.",
+      "en": "Mileage, body type and engine determine which jobs are due and the total price. An X-ray view of the car, modeled in 3D for this demo, links each part to its job. The scheduler assigns cars to three lifts without overlaps, skips Sundays and public holidays, and flags Bogotá's license plate driving restrictions. When the shop updates a job's status, the customer sees it in their request. Data stays in the browser."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-taller-motor-norte.png",
+    "mediaCaption": {
+      "es": "Portada de Motor Norte con un automóvil rojo y un odómetro en 82.000 km",
+      "en": "Motor Norte home page with a red sedan and an odometer reading 82,000 km"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Blender",
+      "Playwright",
+      "axe-core"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/taller-motor-norte/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
