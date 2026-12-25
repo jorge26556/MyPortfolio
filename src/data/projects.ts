@@ -250,6 +250,38 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/taller-motor-norte/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-casa-forma",
+    "title": {
+      "es": "Estudio Casa Forma",
+      "en": "Estudio Casa Forma"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Encuentra una clase con cupo, escoge tu cama en la sala y recibe un pase de prueba para guardar en el calendario.",
+      "en": "Concept demo. Find a class with open spots, choose your reformer in the room, and get a sample pass to save to your calendar."
+    },
+    "longDescription": {
+      "es": "El horario se filtra por tipo de clase, nivel, hora, instructor y cupo. La sala se ve desde arriba y cada persona escoge su cama o colchoneta. Si la clase está llena, entra a una lista de espera. El comparador de planes calcula qué opción cuesta menos según las clases por semana. El estudio ve la ocupación y marca la llegada. La figura y la sala se modelaron en 3D para la demo. Los datos se quedan en el navegador.",
+      "en": "The schedule filters by class type, level, time, instructor and availability. The room is shown from above, and each person picks a reformer or mat. If a class is full, they can join a waitlist. The plan comparison works out the cheapest option based on classes per week. The studio sees occupancy and checks people in. The figure and room were modeled in 3D for this demo. Data stays in the browser."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-casa-forma.png",
+    "mediaCaption": {
+      "es": "Portada de Casa Forma con una figura 3D que hace pilates sobre una cama de madera",
+      "en": "Casa Forma home page with a 3D figure doing pilates on a wooden reformer"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Blender",
+      "Playwright",
+      "axe-core"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/casa-forma/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
