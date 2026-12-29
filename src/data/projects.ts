@@ -282,6 +282,38 @@ export const projectsData: Project[] = [
     "liveUrl": "https://demos.dyangotech.com/casa-forma/",
     "featured": false
   },
+  {
+    "id": "dyango-demo-hotel-patio-alto",
+    "title": {
+      "es": "Hotel Patio Alto",
+      "en": "Hotel Patio Alto"
+    },
+    "shortDescription": {
+      "es": "Demo conceptual. Escoge una ventana encendida del patio, mira cuánto vale cada noche y aparta una habitación de prueba.",
+      "en": "Concept demo. Pick a lit window in the courtyard, see what each night costs, and make a sample room booking."
+    },
+    "longDescription": {
+      "es": "Las ventanas encendidas son las habitaciones libres en las fechas escogidas. El precio se muestra noche por noche según la temporada, con extras, tarifa e IVA, y la demo avisa si llegar otro día cuesta menos. Se comparan hasta tres habitaciones dibujadas a la misma escala. El hotel ve su ocupación en un tablero y ajusta las tarifas por temporada. El patio y las habitaciones se modelaron en 3D para la demo. Los datos se quedan en el navegador.",
+      "en": "Lit windows are the rooms available on the chosen dates. Prices are shown night by night based on the season, with extras, rate type and tax, and the demo points out when arriving on another day costs less. Up to three rooms can be compared, drawn to the same scale. The hotel sees its occupancy on a board and adjusts seasonal rates. The courtyard and rooms were modeled in 3D for this demo. Data stays in the browser."
+    },
+    "mediaType": "image",
+    "imageUrl": "/projects/images/dyango-demo-hotel-patio-alto.png",
+    "mediaCaption": {
+      "es": "Portada de Hotel Patio Alto con un patio colonial al anochecer y las ventanas de las habitaciones libres encendidas",
+      "en": "Hotel Patio Alto home page with a colonial courtyard at dusk and the windows of available rooms lit up"
+    },
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Blender",
+      "Playwright",
+      "axe-core"
+    ],
+    "category": "Web",
+    "liveUrl": "https://demos.dyangotech.com/hotel-patio-alto/",
+    "featured": false
+  },
   // END DyangoTech demos
   {
     id: "proj-1",
